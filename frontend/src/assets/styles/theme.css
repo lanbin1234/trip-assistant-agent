@@ -1,0 +1,28 @@
+:root {
+  color-scheme: light;
+  --app-bg:
+    radial-gradient(circle at top left, rgba(20, 138, 127, 0.18), transparent 28%),
+    radial-gradient(circle at top right, rgba(233, 179, 70, 0.15), transparent 24%),
+    linear-gradient(180deg, #f6fbfa 0%, #f3f6fb 48%, #eef3f2 100%);
+  --surface-main: rgba(255, 255, 255, 0.92);
+  --surface-soft: rgba(246, 250, 249, 0.95);
+  --surface-emphasis: #f3f8f7;
+  --border-soft: rgba(28, 55, 74, 0.12);
+  --border-strong: rgba(28, 55, 74, 0.2);
+  --text-main: #152033;
+  --text-subtle: #5f6c80;
+  --text-faint: #8090a4;
+  --brand: #0f766e;
+  --brand-strong: #0a5e58;
+  --brand-soft: rgba(15, 118, 110, 0.1);
+  --accent: #dc8f22;
+  --accent-soft: rgba(220, 143, 34, 0.12);
+  --success: #1f9d62;
+  --warning: #c9831e;
+  --error: #cf4f4f;
+  --shadow-soft: 0 18px 50px rgba(25, 52, 71, 0.08);
+  --radius-card: 22px;
+  --radius-soft: 16px;
+  --radius-pill: 999px;
+  --page-width: 1260px;
+}
